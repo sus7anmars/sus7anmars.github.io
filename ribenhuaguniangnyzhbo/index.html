@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本花姑娘nyzhbo_日本花姑娘nyzhbo品牌产品与新品资讯_日本花姑娘nyzhbo官网</title>
+<meta name="description" content="日本花姑娘nyzhbo品牌官网，呈现日本花姑娘nyzhbo的产品体系、新品资讯、成分工艺解析与线下体验门店，了解日本花姑娘nyzhbo品牌故事与选购方式。">
+<meta name="keywords" content="日本花姑娘nyzhbo,日本花姑娘nyzhbo品牌,日本花姑娘nyzhbo新品,日本花姑娘nyzhbo门店">
+<link rel="canonical" href="https://www.nyzhbo.com/">
+<style>
+:root{
+  --brand:#b0394f;
+  --brand-dark:#8c2a3d;
+  --brand-soft:#f6e4e7;
+  --accent:#2f6f6b;
+  --accent-soft:#e2efed;
+  --ink:#1e2026;
+  --ink-2:#4a4f5c;
+  --ink-3:#7a8090;
+  --bg:#fbf8f9;
+  --card:#ffffff;
+  --line:#e7dfe2;
+  --shadow:0 10px 30px rgba(120,32,52,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;justify-content:center;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:var(--card);cursor:pointer;color:var(--ink);
+}
+.nav-toggle .bar{display:block;width:20px;height:2px;background:currentColor;position:relative}
+.nav-toggle .bar::before,.nav-toggle .bar::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;
+}
+.nav-toggle .bar::before{top:-6px}
+.nav-toggle .bar::after{top:6px}
+.main-nav ul{
+  display:flex;gap:.4rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;
+}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.header-search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+}
+.header-search input{
+  width:clamp(140px,18vw,220px);padding:.5rem .85rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.9rem;color:var(--ink);
+}
+.header-search input::placeholder{color:var(--ink-3)}
+.header-search button{
+  border:none;border-radius:999px;padding:.5rem .9rem;
+  background:var(--brand);color:#fff;font-weight:700;cursor:pointer;font-size:.88rem;
+}
+.header-search button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#fbeef1 0%,#f5f9f8 55%,#fdf7f8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(176,57,79,.16),rgba(176,57,79,0) 70%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4.4rem) 0;
+}
+.hero-eyebrow{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.82rem;
+  letter-spacing:.06em;
+}
+h1{
+  font-size:clamp(1.75rem,3.6vw,2.85rem);line-height:1.28;margin:.9rem 0 .8rem;
+  font-weight:800;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.2vw,1.08rem);margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.4rem;border-radius:999px;
+  font-weight:700;cursor:pointer;border:1px solid transparent;font-size:.96rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(176,57,79,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:var(--card);
+}
+.hero-figure figcaption{
+  padding:.7rem .95rem;font-size:.82rem;color:var(--ink-3);border-top:1px solid var(--line);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;
+}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+h2{
+  font-size:clamp(1.35rem,2.4vw,1.95rem);line-height:1.35;margin:0 0 .6rem;
+  font-weight:800;letter-spacing:-.01em;
+}
+h3{font-size:clamp(1.02rem,1.4vw,1.18rem);margin:0 0 .5rem;font-weight:700}
+.section-head p{color:var(--ink-2);margin:0}
+.band-alt{background:linear-gradient(180deg,#ffffff 0%,#fbf8f9 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.5rem;
+}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-2);font-size:.88rem;font-weight:600;cursor:pointer;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.84rem;color:var(--ink-3);margin-left:auto}
+
+/* cards */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e3c6cc;
+}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{color:var(--ink-2);font-size:.9rem;margin:0}
+.card-meta{font-size:.78rem;color:var(--ink-3);margin-top:auto}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding:0 1.05rem 1.05rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .75rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  font-size:.82rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.is-liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.is-saved{background:var(--accent-soft);border-color:var(--accent);color:#1f514d}
+.empty-tip{
+  grid-column:1/-1;padding:2rem;text-align:center;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.story-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.85rem 1rem;
+}
+.timeline b{color:var(--brand-dark)}
+.timeline span{display:block;color:var(--ink-2);font-size:.9rem}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;
+}
+.feature .num{
+  display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;
+  border-radius:10px;background:var(--accent-soft);color:#1f514d;font-weight:800;margin-bottom:.6rem;
+}
+.feature p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* quote / news */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.news-list li{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.news-list li:hover{border-color:var(--brand);transform:translateX(4px)}
+.news-date{font-size:.8rem;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+.news-list p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.copy-link{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.35rem .8rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+}
+.copy-link:hover{border-color:var(--accent);color:#1f514d}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .2s ease}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.is-open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(120deg,#8c2a3d,#b0394f 55%,#2f6f6b 130%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:rgba(255,255,255,.86);margin:0}
+.sub-form{display:flex;flex-direction:column;gap:.7rem}
+.sub-form input{
+  padding:.85rem 1rem;border-radius:12px;border:none;font-size:.95rem;color:var(--ink);
+}
+.sub-form button{
+  padding:.85rem 1rem;border-radius:12px;border:none;background:#fff;color:var(--brand-dark);
+  font-weight:800;cursor:pointer;font-size:.95rem;
+}
+.sub-form button:hover{background:var(--brand-soft)}
+.form-msg{font-size:.85rem;min-height:1.2em;color:#ffe9ee}
+
+/* footer */
+.site-footer{background:#1e2026;color:#c9cdd8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c9cdd8;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;color:#9aa0ae;margin:.5rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8b91a0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e2026;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-dark);
+  font-size:1.1rem;font-weight:800;cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:60;
+}
+.backtop.is-show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .story-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--bg);
+    border-bottom:1px solid var(--line);display:none;
+  }
+  .main-nav.is-open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem;border-radius:10px}
+  .header-search{margin-left:0;order:3;width:100%}
+  .header-search input{flex:1;width:auto}
+  .header-inner{flex-wrap:wrap;row-gap:.6rem}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .news-list li{grid-template-columns:1fr;gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-hint{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">日本花姑娘<span>nyzhbo</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span class="bar" aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" data-nav>首页</a></li>
+        <li><a href="#products" data-nav>产品系列</a></li>
+        <li><a href="#story" data-nav>品牌故事</a></li>
+        <li><a href="#craft" data-nav>工艺与成分</a></li>
+        <li><a href="#news" data-nav>品牌资讯</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-search">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索日本花姑娘nyzhbo产品</label>
+      <input id="siteSearch" type="search" placeholder="搜索产品 / 资讯" aria-describedby="searchHint">
+      <button type="button" id="searchBtn">搜索</button>
+      <span id="searchHint" style="position:absolute;left:-9999px">输入关键词后点击搜索，将在产品系列中显示匹配结果</span>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow">品牌官网 · 2026 更新</span>
+        <h1 id="heroTitle">日本花姑娘nyzhbo：把细致养护做进日常的<em>日本花姑娘nyzhbo</em>品牌</h1>
+        <p class="lead">日本花姑娘nyzhbo 以东方植物配方与稳定的品控体系为核心，围绕肌肤清洁、保湿修护与场景化护理，构建覆盖日常通勤、换季敏感、旅行随行的完整产品线。我们相信，好的护理产品应当像一件合身的花纹织物，贴身、温和、经得起反复使用。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看日本花姑娘nyzhbo产品系列</a>
+          <a class="btn btn-ghost" href="#story">读懂品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 年</b><span>配方研发与稳定生产积累</span></div>
+          <div class="stat"><b>38 款</b><span>在售产品线 SKU 数量</span></div>
+          <div class="stat"><b>26 城</b><span>线下体验门店与专柜覆盖</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=80" width="1000" height="640" loading="eager" alt="日本花姑娘nyzhbo 品牌主视觉：柔和光线下的护理产品陈列，呈现植物配方与洁净台面">
+        <figcaption>日本花姑娘nyzhbo 2026 年度主视觉：以植物色系与洁净台面表达日常养护理念。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="productsTitle">日本花姑娘nyzhbo 产品系列：按场景选择，而不是按噱头选择</h2>
+        <p>日本花姑娘nyzhbo 将产品体系分为清洁、保湿修护、场景随行与礼盒四大类。每条产品线都以同一套安全评估流程开发，并提供清晰的成分说明与使用建议，方便不同肤质与不同生活节奏的人群快速找到适合自己的组合。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品分类筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="clean">清洁</button>
+        <button class="chip" data-filter="moist">保湿修护</button>
+        <button class="chip" data-filter="travel">场景随行</button>
+        <button class="chip" data-filter="gift">礼盒</button>
+        <span class="filter-hint" id="filterHint">共 8 款产品</span>
+      </div>
+
+      <div class="card-grid" id="productGrid">
+        <article class="card" data-cat="clean" data-name="雪见净透洁颜乳 日本花姑娘nyzhbo">
+          <div class="card-media">
+            <span class="tag">清洁</span>
+            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=80" width="800" height="500" loading="lazy" alt="日本花姑娘nyzhbo 雪见净透洁颜乳产品图，白色瓶身置于浅色台面">
+          </div>
+          <div class="card-body">
+            <h3>雪见净透洁颜乳</h3>
+            <p>氨基酸复配表活体系，泡沫细密，冲洗后不紧绷，适合早晚日常清洁与通勤后卸除轻度防晒。</p>
+            <div class="card-meta">规格 150ml · 建议零售价 ¥128</div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">236</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="moist" data-name="花裳润泽修护精华 日本花姑娘nyzhbo">
+          <div class="card-media">
+            <span class="tag">保湿修护</span>
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" width="800" height="500" loading="lazy" alt="日本花姑娘nyzhbo 花裳润泽修护精华产品图，滴管瓶与你淡粉色背景">
+          </div>
+          <div class="card-body">
+            <h3>花裳润泽修护精华</h3>
+            <p>以植物鞘氨醇与泛醇为核心，质地清爽易吸收，适合换季干燥、空调房久待与屏障脆弱时使用。</p>
+            <div class="card-meta">规格 30ml · 建议零售价 ¥268</div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">412</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-name="行旅随身护理三件组 日本花姑娘nyzhbo">
+          <div class="card-media">
+            <span class="tag">场景随行</span>
+            <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80" width="800" height="500" loading="lazy" alt="日本花姑娘nyzhbo 行旅随身护理三件组产品图，旅行收纳包中的小规格产品">
+          </div>
+          <div class="card-body">
+            <h3>行旅随身护理三件组</h3>
+            <p>洁颜、保湿与身体护理三支小规格组合，符合登机携带要求，短途出差与周末旅行都能一句话说清怎么用。</p>
+            <div class="card-meta">三支装 · 建议零售价 ¥198</div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">178</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-name="和纹礼盒 日本花姑娘nyzhbo">
+          <div class="card-media">
+            <span class="tag">礼盒</span>
+            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80" width="800" height="500" loading="lazy" alt="日本花姑娘nyzhbo 和纹礼盒产品图，礼盒与织纹包装纸陈列">
+          </div>
+          <div class="card-body">
+            <h3>和纹礼盒</h3>
+            <p>以传统织物纹样为灵感的礼盒设计，内含洁颜乳与修护精华，适合节庆赠礼与企业定制需求。</p>
+            <div class="card-meta">双支礼盒 · 建议零售价 ¥368</div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">305</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="clean" data-name="樱花温和卸妆膏 日本花姑娘nyzhbo">
+          <div class="card-media">
+            <span class="tag">清洁</span>
+            <img src="https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?auto=format&fit=crop&w=800&q=80" width="800" height="500" loading="lazy" alt="日本花姑娘nyzhbo 樱花温和卸妆膏产品图，罐装膏体与取用勺">
+          </div>
+          <div class="card-body">
+            <h3>樱花温和卸妆膏</h3>
+            <p>遇肤即化的膏体质地，配合植物油脂溶解彩妆与油脂污垢，卸后无需二次清洁，减少擦拭摩擦。</p>
+            <div class="card-meta">规格 100g · 建议零售价 ¥158</div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">264</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="moist" data-name="四季屏障修护面霜 日本花姑娘nyzhbo">
+          <div class="card-media">
+            <span class="tag">保湿修护</span>
+            <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80" width="800" height="500" loading="lazy" alt="日本花姑娘nyzhbo 四季屏障修护面霜产品图，面霜罐与植物叶片">
+          </div>
+          <div class="card-body">
+            <h3>四季屏障修护面霜</h3>
+            <p>以神经酰胺与植物角鲨烷构建锁水层，秋冬当保湿主力，春夏可薄涂作为夜间修护。</p>
+            <div class="card-meta">规格 50g · 建议零售价 ¥228</div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">389</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-name="通勤润护唇膏 日本花姑娘nyzhbo">
+          <div class="card-media">
+            <span class="tag">场景随行</span>
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80" width="800" height="500" loading="lazy" alt="日本花姑娘nyzhbo 通勤润护唇膏产品图，两支唇膏随身携带">
+          </div>
+          <div class="card-body">
+            <h3>通勤润护唇膏</h3>
+            <p>无香精配方，膏体柔润不黏腻，办公室暖气与地铁干燥环境下可随时补涂，素颜也能安心用。</p>
+            <div class="card-meta">规格 4g · 建议零售价 ¥68</div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">152</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-name="新岁限定护理礼盒 日本花姑娘nyzhbo">
+          <div class="card-media">
+            <span class="tag">礼盒</span>
+            <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=800&q=80" width="800" height="500" loading="lazy" alt="日本花姑娘nyzhbo 新岁限定护理礼盒产品图，节日氛围下的红色礼盒">
+          </div>
+          <div class="card-body">
+            <h3>新岁限定护理礼盒</h3>
+            <p>每年更新一次包装与组合，包含四支明星单品，适合作为新年与节庆的体面赠礼方案。</p>
+            <div class="card-meta">四支礼盒 · 建议零售价 ¥498</div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">341</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的产品，试试「洁颜」「精华」「礼盒」等关键词，或点击「全部」查看完整列表。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="band-alt" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="storyTitle">日本花姑娘nyzhbo 品牌故事：从一匹纹样织物开始</h2>
+        <p>品牌创立之初，日本花姑娘nyzhbo 的研发团队在整理东亚传统织物纹样时发现，花纹之所以耐看，是因为它重复、克制、有节奏。这恰好也是护理产品该有的样子：不追求一次惊艳，而是日复一日稳定地发挥作用。</p>
+      </div>
+      <div class="story-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=900&q=80" width="900" height="620" loading="lazy" alt="日本花姑娘nyzhbo 品牌研发场景，实验台上摆放原料样本与配方记录">
+          <figcaption>日本花姑娘nyzhbo 研发中心：每一款配方都经过多轮稳定性与耐受性测试。</figcaption>
+        </figure>
+        <div>
+          <p>日本花姑娘nyzhbo 把产品开发拆成三个明确的阶段：原料筛选、配方验证与使用体验回访。原料端优先选择可追溯产地的植物提取物，配方端坚持精简原则，避免无必要的叠加；体验回访则由长期使用者完成，记录真实的使用感受与改进建议。</p>
+          <ul class="timeline">
+            <li><b>2014 年</b><span>日本花姑娘nyzhbo 首条清洁产品线完成配方定型，同年建立原料追溯档案。</span></li>
+            <li><b>2018 年</b><span>保湿修护系列上线，品牌首次提出「按场景选择」的产品组织方式。</span></li>
+            <li><b>2021 年</b><span>日本花姑娘nyzhbo 完成全线产品安全评估流程升级，对外公开成分说明。</span></li>
+            <li><b>2024 年</b><span>线下体验门店进入 26 座城市，建立门店试用与线上咨询的联动机制。</span></li>
+            <li><b>2026 年</b><span>日本花姑娘nyzhbo 推出行旅随行系列与年度限定礼盒，完善全场景产品矩阵。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="craftTitle">工艺与成分：日本花姑娘nyzhbo 的四条研发准则</h2>
+        <p>产品的可信度来自细节。日本花姑娘nyzhbo 在产品开发中坚持四条准则，它们决定了从原料到成品的每一步判断，也解释了为什么同一款产品在不同季节都能保持稳定表现。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>原料可追溯</h3>
+          <p>植物提取物按批次记录产地、采收季与供应商信息，核心原料保留至少两年的留样，方便在问题出现时快速回溯。</p>
+        </article>
+        <article class="feature">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>配方做减法</h3>
+          <p>日本花姑娘nyzhbo 控制每支配方的成分数量，去掉装饰性添加，让每一类成分都承担明确功能，降低使用者的判断成本。</p>
+        </article>
+        <article class="feature">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>耐受性验证</h3>
+          <p>新品上市前完成多轮稳定性与皮肤耐受性测试，测试记录与结论同步给门店顾问，确保线下推荐与线上信息一致。</p>
+        </article>
+        <article class="feature">
+          <span class="num" aria-hidden="true">4</span>
+          <h3>体验长期回访</h3>
+          <p>日本花姑娘nyzhbo 邀请长期使用者参与回访，收集质地、气味、吸收速度等主观反馈，作为配方迭代的重要依据。</p>
+        </article>
+      </div>
+      <p style="color:var(--ink-2);max-width:860px;margin-top:1.4rem">在包装环节，日本花姑娘nyzhbo 采用可回收材质与简化结构，减少不必要的层叠与塑封；门店同时提供空瓶回收说明，让护理习惯与日常环保行动能够自然衔接，而不是额外增加负担。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="band-alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">日本花姑娘nyzhbo 品牌资讯与新品动态</h2>
+        <p>来自日本花姑娘nyzhbo 研发中心、门店与用户体验部门的最新消息，涵盖新品上市、配方调整说明与线下活动安排。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">2026-11-28</span>
+          <p><strong>日本花姑娘nyzhbo 行旅随行系列扩容</strong>：新增两款 50ml 规格单品，进一步完善差旅与周末出行的轻量组合，门店同步提供收纳包搭配。</p>
+          <button class="copy-link" type="button" data-copy="https://www.nyzhbo.com/#news">复制链接</button>
+        </li>
+        <li>
+          <span class="news-date">2026-10-16</span>
+          <p><strong>花裳润泽修护精华配方微调</strong>：日本花姑娘nyzhbo 在保湿基底比例上做了优化，肤感更轻薄，原有 30ml 与 50ml 规格包装同步更新。</p>
+          <button class="copy-link" type="button" data-copy="https://www.nyzhbo.com/#news">复制链接</button>
+        </li>
+        <li>
+          <span class="news-date">2026-09-09</span>
+          <p><strong>26 城体验门店完成换季试用陈列</strong>：门店增加换季敏感期试用台与用量建议卡，消费者可在顾问陪同下完成肤感对比。</p>
+          <button class="copy-link" type="button" data-copy="https://www.nyzhbo.com/#news">复制链接</button>
+        </li>
+        <li>
+          <span class="news-date">2026-08-21</span>
+          <p><strong>日本花姑娘nyzhbo 新岁限定礼盒预约开启</strong>：年度礼盒延续织物纹样设计语言，提供企业定制与企业批量赠礼方案。</p>
+          <button class="copy-link" type="button" data-copy="https://www.nyzhbo.com/#news">复制链接</button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">关于日本花姑娘nyzhbo 的常见问题</h2>
+        <p>整理自客服与门店咨询中出现频率最高的问题，覆盖选购、使用与售后三个方面。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日本花姑娘nyzhbo 产品适合敏感肌吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日本花姑娘nyzhbo 全线产品均完成皮肤耐受性测试，并以精简配方为开发原则。敏感肌人群建议先在耳后或下颌局部试用两到三天，无异常后再扩大使用范围；换季期间可优先选择保湿修护系列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断自己该选哪条产品线？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可从两个问题出发：一是当前的清洁需求，是否每天使用防晒或彩妆；二是环境变化，是否存在干燥、暖气或频繁出差的情况。日本花姑娘nyzhbo 建议按「清洁 + 保湿修护」的基础组合起步，再按场景补充随行或卸妆单品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下门店是否可以预约体验？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。日本花姑娘nyzhbo 在 26 座城市设有体验门店与专柜，支持到店试用与顾问咨询。建议在到店前先通过线上渠道确认当日库存，门店顾问会根据肤质与使用习惯给出组合建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">礼盒与定制订单的交期如何安排？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规礼盒按下单顺序发货，节庆高峰期间建议提前预留充足时间。企业定制订单需确认包装数量与印制内容，日本花姑娘nyzhbo 会在方案确认后提供明确的交期与物流安排。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅日本花姑娘nyzhbo 品牌通讯</h2>
+          <p>留下邮箱，第一时间收到日本花姑娘nyzhbo 新品上市、配方调整说明与门店活动通知。我们只发送与产品相关的内容，随时可退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">电子邮箱</label>
+          <input id="subEmail" type="email" placeholder="请输入常用邮箱" autocomplete="email" required>
+          <button type="submit">立即订阅</button>
+          <span class="form-msg" id="subMsg" role="status"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>日本花姑娘nyzhbo</h4>
+        <p>日本花姑娘nyzhbo 专注日常护理产品研发与稳定生产，以植物配方与精简成分原则服务不同肤质人群，让护理成为一件容易坚持的事。</p>
+      </div>
+      <div>
+        <h4>产品导航</h4>
+        <ul>
+          <li><a href="#products">日本花姑娘nyzhbo 产品系列</a></li>
+          <li><a href="#craft">工艺与成分</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资讯与服务</h4>
+        <ul>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:service@nyzhbo.com">service@nyzhbo.com</a></li>
+          <li><a href="tel:+862100000000">客服热线 400-000-0000</a></li>
+          <li><span style="font-size:.9rem;color:#9aa0ae">工作日 9:00 – 18:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本花姑娘nyzhbo 品牌官网 保留所有权利</span>
+      <span>页面更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"日本花姑娘nyzhbo",
+      "alternateName":"日本花姑娘nyzhbo 品牌",
+      "slogan":"把细致养护做进日常",
+      "url":"https://www.nyzhbo.com/",
+      "description":"日本花姑娘nyzhbo 是以植物配方与精简成分为核心的护理产品品牌，提供清洁、保湿修护、场景随行与礼盒四大产品系列。"
+    },
+    {
+      "@type":"WebSite",
+      "name":"日本花姑娘nyzhbo 官网",
+      "url":"https://www.nyzhbo.com/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.nyzhbo.com/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"日本花姑娘nyzhbo",
+      "url":"https://www.nyzhbo.com/",
+      "email":"service@nyzhbo.com",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"400-000-0000",
+        "contactType":"customer service",
+        "areaServed":"CN",
+        "availableLanguage":"zh-CN"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.closest('a') && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('is-show', window.scrollY > 600);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 产品分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var filterHint = document.getElementById('filterHint');
+  var currentCat = 'all';
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var text = (card.dataset.name + ' ' + card.innerText).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+    filterHint.textContent = '显示 ' + visible + ' / ' + cards.length + ' 款产品';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      showToast('请输入产品名称或关键词，例如「洁颜」「精华」「礼盒」');
+      return;
+    }
+    applyFilter();
+    var grid = document.getElementById('productGrid');
+    if(grid.querySelector('.card:not([style*="display: none"])')){
+      grid.scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('已按「' + q + '」筛选产品');
+    } else {
+      showToast('未找到与「' + q + '」匹配的产品，可尝试其他关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var liked = likeBtn.classList.toggle('is-liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-link');
+    if(copyBtn){
+      var link = copyBtn.dataset.copy;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，日本花姑娘nyzhbo 的下一期品牌通讯将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
